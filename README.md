@@ -45,7 +45,7 @@
 把整个仓库 clone 到 Claude Code 的 skills 目录即可：
 
 ```bash
-git clone https://github.com/<your-username>/caramel-pudding.git ~/.claude/skills/caramel-pudding
+git clone https://github.com/pantsbang-yannik/caramel-pudding-skill.git ~/.claude/skills/caramel-pudding
 ```
 
 或手动把 `SKILL.md` 和 `references/` 复制到 `~/.claude/skills/caramel-pudding/` 下。重启 Claude Code 后即可生效。
@@ -107,7 +107,7 @@ A three-stage workflow with **two mandatory human checkpoints**:
 ### Install
 
 ```bash
-git clone https://github.com/<your-username>/caramel-pudding.git ~/.claude/skills/caramel-pudding
+git clone https://github.com/pantsbang-yannik/caramel-pudding-skill.git ~/.claude/skills/caramel-pudding
 ```
 
 Or copy `SKILL.md` and `references/` into `~/.claude/skills/caramel-pudding/`. Restart Claude Code to load it.
